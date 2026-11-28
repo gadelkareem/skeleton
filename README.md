@@ -1,16 +1,14 @@
 <p align="center">
-    <a href="https://skeleton-gadelkareem.onrender.com/">
+    <a href="https://github.com/gadelkareem/skeleton">
         <img src="./binary/logo/logo.svg" width="400" alt="Skeleton">
     </a>
 </p>
 
-# [Skeleton](https://skeleton-gadelkareem.onrender.com/)
+# Skeleton
 [![CI](https://github.com/gadelkareem/skeleton/actions/workflows/ci.yml/badge.svg)](https://github.com/gadelkareem/skeleton/actions/workflows/ci.yml) [![GitHub](https://img.shields.io/badge/GitHub-gadelkareem%2Fskeleton-blue?logo=github)](https://github.com/gadelkareem/skeleton) [![GitLab](https://img.shields.io/badge/GitLab-gadelkareem%2Fskeleton-orange?logo=gitlab)](https://gitlab.com/gadelkareem/skeleton)
 
 
 A complete Golang and Nuxt boilerplate for your project with Subscription management system, backend API, frontend, tests and CI/CD pipelines.
-
-## [Demo](https://skeleton-gadelkareem.onrender.com/)
 
 ## Features
 - Subscription management system using [Stripe](https://stripe.com/) API.
